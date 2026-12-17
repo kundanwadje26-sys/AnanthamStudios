@@ -1,0 +1,12 @@
+{
+  "name": "Anantham Studios",
+  "short_name": "Anantham",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#0F4C45",
+  "background_color": "#FBF8F2",
+  "display": "standalone",
+  "start_url": "./"
+}
